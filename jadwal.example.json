@@ -1,0 +1,6 @@
+[
+  { "hari": 0, "jam": "08:00", "matkul": "Contoh Matkul A", "ruang": "R101", "dosen": "Pak Contoh" },
+  { "hari": 1, "jam": "10:00", "matkul": "Contoh Matkul B", "ruang": "Lab 1", "dosen": "Ibu Contoh" },
+  { "hari": 3, "jam": "13:00", "matkul": "Contoh Praktikum", "ruang": "", "dosen": "Aslab Kak Contoh" },
+  { "hari": 4, "jam": "09:00", "matkul": "Contoh Matkul Online", "ruang": "Online", "dosen": "" }
+]

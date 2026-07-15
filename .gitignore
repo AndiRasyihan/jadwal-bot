@@ -1,0 +1,12 @@
+# Kredensial — jangan pernah di-push
+.env
+
+# Jadwal kuliah pribadi (privasi) — pakai jadwal.example.json sebagai template
+jadwal.json
+
+# Database lokal
+*.db
+
+# Cache Python
+__pycache__/
+*.pyc
